@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm yx-et-54 👋
 
-<!--
-**yx-et-54/yx-et-54** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 用 AI 把想法做成能跑起来的东西。
 
-Here are some ideas to get you started:
+## 关于我
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 方向：AI 应用开发（模型接入 / RAG / Agent）
+- 🌱 正在学：LLM 工程化与本地部署
+- 🛠 常用工具：Python · TypeScript · Git
+
+## 技能栈
+
+| 分类 | 内容 |
+| --- | --- |
+| 语言 | Python、JavaScript / TypeScript |
+| AI | LLM API 调用、Prompt 设计、RAG、Agent、Ollama 本地模型 |
+| 工程 | Git / GitHub、GitHub Actions、Docker |
+
+## 项目
+
+项目整理中，后续会陆续补齐。
+
+## 联系
+
+- GitHub：[@yx-et-54](https://github.com/yx-et-54)
